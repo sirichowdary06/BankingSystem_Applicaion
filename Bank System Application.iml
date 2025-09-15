@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <!-- Module configuration for the Banking System Application -->
+  <component name="NewModuleRootManager" languageLevel="JDK_17" inherit-compiler-output="true">
+    <!-- Exclude output directories from indexing -->
+    <exclude-output />
+    <!-- Define content roots -->
+    <content url="file://$MODULE_DIR$">
+      <!-- Main source folder for application code -->
+      <sourceFolder url="file://$MODULE_DIR$/src/main/java" isTestSource="false" />
+      <!-- Test source folder for unit tests -->
+      <sourceFolder url="file://$MODULE_DIR$/src/test/java" isTestSource="true" />
+    </content>
+    <!-- Use the project's JDK -->
+    <orderEntry type="inheritedJdk" />
+    <!-- Include source folders -->
+    <orderEntry type="sourceFolder" forTests="false" />
+    <!-- MySQL Connector/J library -->
+    <orderEntry type="module-library" scope="PROVIDED">
+      <library>
+        <CLASSES>
+          <!-- Use a platform-independent path for the MySQL Connector -->
+          <root url="jar://$USER_HOME$/lib/mysql-connector-j-8.4.0.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+  </component>
+</module>
